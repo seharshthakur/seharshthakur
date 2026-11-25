@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
 I am a third year Computer science and engineering undergraduate at Jaypee University of Information Technology,<br>currently learning about different technologies and tech stacks.<br>
 
 
